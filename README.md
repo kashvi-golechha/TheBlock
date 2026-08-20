@@ -69,3 +69,6 @@ http://localhost:5173
 ## Team
 
 Columbia University — Applied User Interface & AI
+
+## Presentation
+[View project slides](the_block_presentation_deck.pdf)
