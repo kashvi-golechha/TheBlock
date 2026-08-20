@@ -72,3 +72,6 @@ Columbia University — Applied User Interface & AI
 
 ## Presentation
 [View project slides](The%20Block%20Presentation%20Deck.pdf)
+
+## Demo
+[Watch the AI chat assistant in action](https://youtu.be/GV7HH_pIbQU)
